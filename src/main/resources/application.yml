@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: om-sai-auto-parts
+  datasource:
+    url: jdbc:postgresql://localhost:5432/omsai
+    username: ${DB_USER:omsai}
+    password: ${DB_PASSWORD:omsai}
+  jpa:
+    hibernate:
+      ddl-auto: validate   # schema is owned by Flyway
+    open-in-view: false
+  flyway:
+    enabled: true
+server:
+  port: 8080
+app:
+  cors-allowed-origins: http://localhost:3000
